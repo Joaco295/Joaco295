@@ -36,6 +36,7 @@ Contáctame en: <a href="mailto:blancablacido@gmail.com">joacojoaco295@gmail.com
 <span>
   <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white">
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
+  <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white">
 </span>  
 
 <h4>Redes y Contacto</h4>
