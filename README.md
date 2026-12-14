@@ -5,6 +5,16 @@ y busco mi primera experiencia profesional en desarrollo o soporte técnico.
 
 📫 Contáctame en: <a href="mailto:joacojoaco295@gmail.com">joacojoaco295@gmail.com</a>  
 
+<h2>💻 Proyectos <h2>
+  
+<b>API de Stock</b>(En desarrollo) <br/> 
+Interfaz de programación de aplicaciones en capas, hecha en C# y .NET con base de datos MySQL, para gestionar productos y existencias. <a href="">Ver repositorio</a>
+
+<br/><br/>
+
+<b>API de Stock</b>(En desarrollo) 
+Página de presentación hecha con HTML y CSS, publicada con GitHub Pages. <a href="https://joaco295.github.io/Landing-page">Ver Pagina</a>
+
 <h2>
   <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExY3l0cWxnMHdtc2lsYXV5bG9zMmQ5ZHgya3Jrdjc1Zng0a3NlbnRkbSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/pGnNhScvs9Udt1WSkA/giphy.gif" width="25px">
   Estudios
@@ -20,6 +30,7 @@ y busco mi primera experiencia profesional en desarrollo o soporte técnico.
 🎓 Bachiller en Economía <br/>
 📅 2017 - 2023 <br/>
 ✅ Finalizado. <br/>
+💻
 
 <h2><img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="25px"> Habilidades</h2>
 
