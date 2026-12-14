@@ -1,5 +1,5 @@
 <h1 align="center"><b>Hola , Soy Joaquin Moreno </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
-Soy estudiante de la carrera de <b>Ingeniería en Informatica</b>, actualmente me encuentro en el segundo año.  
+Soy estudiante de la carrera de <b>Ingeniería en Informatica</b>, actualmente me encuentro cursando segundo año.  
 Estoy aprendiendo desarrollo de software: backend con C# y .NET, y front-end con JavaScript. Hago proyectos propios para practicar 
 y busco mi primera experiencia profesional en desarrollo o soporte técnico.
 
