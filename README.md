@@ -47,10 +47,3 @@ Me apasiona aprender y crear soluciones.
 <a href="https://www.instagram.com/moreenojoaco/" target="_blank"><img  alt="Instagram"  src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white"></a>
 </p>
 
-<h4>Tecnologías</h4>
-<h2><img src="https://media.giphy.com/media/cj87CxfRtrUifF3Ryk/giphy.gif" width="25px"> Estadísticas de GitHub:</h2>  
-
-<div align="center">
- <img src="https://github-readme-stats.vercel.app/api?username=Joaco295&show_icons=true&theme=tokyonight&locale=es&custom_title=Estadísticas%20de%20Reyna" height="250"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Joaco295&theme=material-palenight" height="250"/>
-</div>
