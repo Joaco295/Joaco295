@@ -35,7 +35,6 @@ Contáctame en: <a href="mailto:blancablacido@gmail.com">joacojoaco295@gmail.com
 <h4>Tecnologías</h4>
 <span>
   <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white">
-  <img src="https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react&logoColor=61DAFB">
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
 </span>  
 
