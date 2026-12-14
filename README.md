@@ -10,7 +10,7 @@ y busco mi primera experiencia profesional en desarrollo o soporte técnico.
 <b>API de Stock</b>(En desarrollo) <br/> 
 Interfaz de programación de aplicaciones en capas, hecha en C# y .NET con base de datos MySQL, para gestionar productos y existencias. <a href="">Ver repositorio</a>
 
-<b>API de Stock</b>(En desarrollo) <br/>
+<b>Landing page personal</b> <br/>
 Página de presentación hecha con HTML y CSS, publicada con GitHub Pages. <a href="https://joaco295.github.io/Landing-page">Ver Pagina</a>
 
 <h2>
