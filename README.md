@@ -45,3 +45,11 @@ Contáctame en: <a href="mailto:blancablacido@gmail.com">joacojoaco295@gmail.com
 <a href="mailto:joacojoaco295@gmail.com" target="_blank"><img  alt="Gmail"  src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
 <a href="https://www.instagram.com/moreenojoaco/" target="_blank"><img  alt="Instagram"  src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white"></a>
 </p>
+
+<h4>Tecnologías</h4>
+<div>
+<h2>Github stats:</h2> 
+
+[![](https://github-readme-stats.vercel.app/api?username=Joaco295&show_icons=true&theme=tokyonight&hide_border=true&locale=en)](https://github.com/Joaco295)
+[![](https://github-readme-streak-stats.herokuapp.com/?user=Joaco295&theme=material-palenight)](https://github.com/Joaco295)
+</div>
