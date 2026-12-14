@@ -12,7 +12,7 @@ Interfaz de programación de aplicaciones en capas, hecha en C# y .NET con base 
 
 <br/><br/>
 
-<b>API de Stock</b>(En desarrollo) 
+<b>API de Stock</b>(En desarrollo) <br/>
 Página de presentación hecha con HTML y CSS, publicada con GitHub Pages. <a href="https://joaco295.github.io/Landing-page">Ver Pagina</a>
 
 <h2>
