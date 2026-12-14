@@ -48,9 +48,11 @@ Contáctame en: <a href="mailto:blancablacido@gmail.com">joacojoaco295@gmail.com
 </p>
 
 <h4>Tecnologías</h4>
-<div>
-<h2>Github stats:</h2> 
+<h2><img src="https://media.giphy.com/media/cj87CxfRtrUifF3Ryk/giphy.gif" width="25px"> Estadísticas de GitHub:</h2>  
 
-[![](https://github-readme-stats.vercel.app/api?username=Joaco295&show_icons=true&theme=tokyonight&hide_border=true&locale=en)](https://github.com/Joaco295)
-[![](https://github-readme-streak-stats.herokuapp.com/?user=Joaco295&theme=material-palenight)](https://github.com/Joaco295)
+<div align="center">
+ <img src="https://github-readme-stats.vercel.app/api?username=Joaco295&show_icons=true&theme=tokyonight&locale=es&custom_title=Estadísticas%20de%20Reyna" height="250"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Joaco295&theme=material-palenight" height="250"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Joaco295&layout=compact&theme=tokyonight&hide_border=false" height="250" />
+
 </div>
