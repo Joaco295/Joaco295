@@ -1,6 +1,6 @@
 <h1 align="center"><b>Hola , Soy Joaquin Moreno </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
-Soy estudiante de la carrera de **Ingeniería en Informatica**, actualmente me encuentro a mitad de mis estudios.  
-Estoy ampliando mis conocimientos en **desarrollo front-end y back-end**, y trabajo como **desarrollador de software independiente**.  
+Soy estudiante de la carrera de <b>Ingeniería en Informatica</b>, actualmente me encuentro a mitad de mis estudios.  
+Estoy ampliando mis conocimientos en <b>desarrollo front-end y back-end</b>, y trabajo como <b>desarrollador de software independiente</b>.  
 Me apasiona aprender y crear soluciones.  
 
 Contáctame en: <a href="mailto:blancablacido@gmail.com">joacojoaco295@gmail.com</a>  
