@@ -1,9 +1,9 @@
 <h1 align="center"><b>Hola , Soy Joaquin Moreno </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
-Soy estudiante de la carrera de <b>Ingeniería en Informatica</b>, actualmente me encuentro a mitad de mis estudios.  
-Estoy ampliando mis conocimientos en <b>desarrollo front-end y back-end</b>, y trabajo como <b>desarrollador de software independiente</b>.  
-Me apasiona aprender y crear soluciones.  
+Soy estudiante de la carrera de <b>Ingeniería en Informatica</b>, actualmente me encuentro en el segundo año.  
+Estoy aprendiendo desarrollo de software: backend con C# y .NET, y front-end con JavaScript. Hago proyectos propios para practicar 
+y busco mi primera experiencia profesional en desarrollo o soporte técnico.
 
-📫 Contáctame en: <a href="mailto:blancablacido@gmail.com">joacojoaco295@gmail.com</a>  
+📫 Contáctame en: <a href="mailto:joacojoaco295@gmail.com">joacojoaco295@gmail.com</a>  
 
 <h2>
   <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExY3l0cWxnMHdtc2lsYXV5bG9zMmQ5ZHgya3Jrdjc1Zng0a3NlbnRkbSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/pGnNhScvs9Udt1WSkA/giphy.gif" width="25px">
@@ -30,6 +30,7 @@ Me apasiona aprender y crear soluciones.
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
   <img src="https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54">
   <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=c-sharp&logoColor=white">
+  <img src="https://img.shields.io/badge/.NET-%235C2D91.svg?style=for-the-badge&logo=.net&logoColor=white">
 </span>  
 
 <h4>Tecnologías</h4>
