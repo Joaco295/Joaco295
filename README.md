@@ -9,14 +9,14 @@ Contáctame en: <a href="mailto:blancablacido@gmail.com">joacojoaco295@gmail.com
   <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExY3l0cWxnMHdtc2lsYXV5bG9zMmQ5ZHgya3Jrdjc1Zng0a3NlbnRkbSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/pGnNhScvs9Udt1WSkA/giphy.gif" width="25px">
   Estudios
 </h2>
-</b>Universidad Nacional Arturo Jauretche (UNAJ)</b> <br/>
+<b>Universidad Nacional Arturo Jauretche (UNAJ)</b> <br/>
 🎓 Ingeniería en Informática <br/>
 📅 2023 – Actualmente <br/>
 ⏳ En curso.  
 
 
 
-</b>Colegio Asunción de María </b>  **<br/>
+<b>Colegio Asunción de María </b> <br/>
 🎓 Bachiller en Economía <br/>
 📅 2017 - 2023 <br/>
 ✅ Finalizado. <br/>
