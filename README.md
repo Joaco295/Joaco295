@@ -5,7 +5,7 @@ y busco mi primera experiencia profesional en desarrollo o soporte técnico.
 
 📫 Contáctame en: <a href="mailto:joacojoaco295@gmail.com">joacojoaco295@gmail.com</a>  
 
-<h2>💻 Proyectos <h2>
+<h2>💻 Proyectos </h2>
   
 <b>API de Stock</b>(En desarrollo) <br/> 
 Interfaz de programación de aplicaciones en capas, hecha en C# y .NET con base de datos MySQL, para gestionar productos y existencias. <a href="">Ver repositorio</a>
