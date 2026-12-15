@@ -28,7 +28,7 @@ Página de presentación hecha con HTML y CSS, publicada con GitHub Pages. <a hr
 🎓 Bachiller en Economía <br/>
 📅 2017 - 2023 <br/>
 ✅ Finalizado. <br/>
-💻
+
 
 <h2><img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="25px"> Habilidades</h2>
 
